@@ -14,4 +14,4 @@ I love coding 👨🏻‍💻, exercising 🥋, reading 📚, and playing video 
 
 ## 🛠 Stack
 
-[![My Stack](https://go-skill-icons.vercel.app/api/icons?i=android,androidstudio,aws,bash,bun,cachyos,chatgpt,cloudflare,css,datagrip,docker,drizzle,fastapi,figma,flameshot,git,github,githubactions,graphql,hibernate,html,hyprland,java,jetpackcompose,kafka,kotlin,linux,mcp,mongodb,nestjs,postgresql,python,quarkus,rust,tailwindcss,tauri,toml,typescript,vuejs,yew,zed,zen&perline=14)](https://github.com/LelouchFR/skill-icons)
+[![My Stack](./assets/stack.svg)](https://github.com/LelouchFR/skill-icons)
